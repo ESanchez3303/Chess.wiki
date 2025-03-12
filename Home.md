@@ -1,0 +1,1 @@
+Welcome!! This is a very simple generic chess game. Just chess is all :)
